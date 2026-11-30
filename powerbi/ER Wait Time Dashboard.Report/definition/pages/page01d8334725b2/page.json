@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.4.0/schema.json",
+  "name": "page01d8334725b2",
+  "displayName": "ER operations",
+  "displayOption": "FitToPage",
+  "height": 600,
+  "width": 1500
+}

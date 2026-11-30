@@ -1,0 +1,178 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "v08731189679ab7",
+  "position": {
+    "x": 24,
+    "y": 380,
+    "z": 8000,
+    "width": 726,
+    "height": 212,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Urgency"
+                    }
+                  },
+                  "Property": "Urgency"
+                }
+              },
+              "queryRef": "Urgency.Urgency",
+              "nativeQueryRef": "Urgency"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Urgency"
+                    }
+                  },
+                  "Property": "Visits"
+                }
+              },
+              "queryRef": "Urgency.Visits",
+              "nativeQueryRef": "Visits"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Urgency"
+                    }
+                  },
+                  "Property": "Min to clinician"
+                }
+              },
+              "queryRef": "Urgency.Min to clinician",
+              "nativeQueryRef": "Min to clinician"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Urgency"
+                    }
+                  },
+                  "Property": "Total wait (min)"
+                }
+              },
+              "queryRef": "Urgency.Total wait (min)",
+              "nativeQueryRef": "Total wait (min)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Urgency"
+                    }
+                  },
+                  "Property": "% over target"
+                }
+              },
+              "queryRef": "Urgency.% over target",
+              "nativeQueryRef": "% over target"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Urgency"
+                    }
+                  },
+                  "Property": "% left unseen"
+                }
+              },
+              "queryRef": "Urgency.% left unseen",
+              "nativeQueryRef": "% left unseen"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "4D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Wait by urgency level'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

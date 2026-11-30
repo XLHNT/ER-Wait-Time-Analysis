@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "ER Wait Time Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "df39a62f-f267-47a0-820e-c4f8b6967393"
+  }
+}

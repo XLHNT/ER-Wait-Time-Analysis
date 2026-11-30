@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "ER Wait Time Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "622053d8-3f13-4de2-acf6-e467361c939f"
+  }
+}

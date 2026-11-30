@@ -1,0 +1,54 @@
+table Headline
+
+	measure 'ER visits' = SUM(Headline[Visits])
+		formatString: #,0
+
+	measure 'Average wait (min)' = SUM(Headline[Avg wait])
+		formatString: 0.0
+
+	measure 'Left without being seen' = SUM(Headline[LWBS pct]) / 100
+		formatString: 0.0%
+
+	measure 'Critical patients over target' = SUM(Headline[Critical over pct]) / 100
+		formatString: 0.0%
+
+	measure 'Wait vs satisfaction (r)' = SUM(Headline[Wait sat r])
+		formatString: 0.00
+
+	column Visits
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Visits
+
+	column 'Avg wait'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Avg wait
+
+	column 'LWBS pct'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: LWBS pct
+
+	column 'Critical over pct'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Critical over pct
+
+	column 'Wait sat r'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Wait sat r
+
+	partition Headline = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [#"Visits" = Int64.Type, #"Avg wait" = Number.Type, #"LWBS pct" = Number.Type, #"Critical over pct" = Number.Type, #"Wait sat r" = Number.Type], {{5000, 81.9, 5.1, 56.3, -0.87}})
+				in
+					Source

@@ -1,0 +1,39 @@
+table Nurse
+
+	measure 'Satisfaction (1-5)' = SUM(Nurse[Satisfaction])
+		formatString: 0.00
+
+	measure 'Average wait by nurse load (min)' = SUM(Nurse[Wait])
+		formatString: 0
+
+	column 'Patients per nurse'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Patients per nurse
+
+	column Visits
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Visits
+
+	column Wait
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Wait
+
+	column Satisfaction
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Satisfaction
+
+	partition Nurse = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [#"Patients per nurse" = Int64.Type, #"Visits" = Int64.Type, #"Wait" = Number.Type, #"Satisfaction" = Number.Type], {{1, 637, 16.1, 4.45}, {2, 605, 20.7, 4.3}, {3, 1323, 63.7, 2.92}, {4, 1800, 107.3, 2.14}, {5, 635, 172.1, 1.11}})
+				in
+					Source

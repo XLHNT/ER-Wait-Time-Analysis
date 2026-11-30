@@ -1,0 +1,52 @@
+table Urgency
+
+	column Order
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Order
+		isHidden
+
+	column Urgency
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Urgency
+		sortByColumn: Order
+
+	column Visits
+		dataType: int64
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Visits
+
+	column 'Min to clinician'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Min to clinician
+
+	column 'Total wait (min)'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Total wait (min)
+
+	column '% over target'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: % over target
+
+	column '% left unseen'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: % left unseen
+
+	partition Urgency = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [#"Order" = Int64.Type, #"Urgency" = Text.Type, #"Visits" = Int64.Type, #"Min to clinician" = Number.Type, #"Total wait (min)" = Number.Type, #"% over target" = Number.Type, #"% left unseen" = Number.Type], {{1, "Critical", 1242, 12.3, 18.4, 56.3, 0.0}, {2, "High", 1245, 26.5, 43.2, 32.1, 0.0}, {3, "Medium", 1291, 52.7, 93.7, 29.6, 4.3}, {4, "Low", 1222, 90.5, 173.5, 16.1, 16.2}})
+				in
+					Source

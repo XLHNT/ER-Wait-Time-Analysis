@@ -1,6 +1,7 @@
 # Emergency Room Wait Time & Operations Analysis
 
 ![SQL](https://img.shields.io/badge/SQL-T--SQL%20%7C%20DuckDB-CC2927?style=flat-square&logo=microsoft-sql-server)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
 ![Analysis](https://img.shields.io/badge/Analysis-Healthcare%20Operations-4CAF50?style=flat-square)
 
 What makes ER patients wait, how does waiting affect satisfaction, and what should a manager change first?
@@ -8,6 +9,10 @@ What makes ER patients wait, how does waiting affect satisfaction, and what shou
 **Data:** public "ER Wait Time" practice dataset. **5,000 visits** across **5 hospitals**, 19 columns: urgency, nurse-to-patient ratio, specialist availability, beds, registration/triage/clinician times, outcome, and satisfaction (1–5). The data is synthetic, so the findings show the method, not real hospitals.
 
 **Tools:** SQL Server (T-SQL) in [`sql/`](sql/); DuckDB + Python in [`analysis/verify_findings.py`](analysis/verify_findings.py) reproduces every number below ([output](insights/verified_output.txt)).
+
+![Power BI dashboard](powerbi/dashboard.png)
+
+**Power BI:** open [`powerbi/ER Wait Time Dashboard.pbip`](powerbi/ER%20Wait%20Time%20Dashboard.pbip) in Power BI Desktop and click **Refresh**. The numbers are embedded in the file, so it needs no data download or connection.
 
 ---
 
