@@ -220,7 +220,7 @@ Identifies need for **dynamic staffing models** rather than uniform weekday sche
 - During budgeting for FTE planning
 
 **Optimization Opportunity:**
-If Monday has 23% higher volume but same staffing as Sunday, we have a clear inefficiency to address.
+Monday has only 6% more visits than Sunday (768 vs 725) but 53% longer average waits (101.6 vs 66.6 min), which points to a staffing problem rather than a demand spike.
 
 **Staffing Recommendations:**
 - Identify highest volume day (likely Monday or Friday)

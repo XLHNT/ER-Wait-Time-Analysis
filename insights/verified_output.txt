@@ -1,0 +1,43 @@
+
+## Overview
+visits | hospitals | avg_wait_min | median_wait_min | left_without_being_seen_pct
+5000 | 5 | 81.9 | 60.0 | 5.1
+
+## Wait by urgency (time to medical professional vs target)
+urgency | visits | avg_min_to_clinician | avg_total_wait | pct_over_target | lwbs_pct
+Critical | 1242 | 12.3 | 18.4 | 56.3 | 0.0
+High | 1245 | 26.5 | 43.2 | 32.1 | 0.0
+Medium | 1291 | 52.7 | 93.7 | 29.6 | 4.3
+Low | 1222 | 90.5 | 173.5 | 16.1 | 16.2
+
+## Day of week
+day | visits | avg_wait_min
+Monday | 768 | 101.6
+Friday | 685 | 90.4
+Thursday | 706 | 84.2
+Tuesday | 741 | 79.1
+Wednesday | 674 | 78.3
+Saturday | 701 | 72.1
+Sunday | 725 | 66.6
+
+## Nurse-to-patient ratio vs satisfaction (1-5 scale)
+patients_per_nurse | visits | avg_wait_min | avg_satisfaction
+1 | 637 | 16.1 | 4.45
+2 | 605 | 20.7 | 4.3
+3 | 1323 | 63.7 | 2.92
+4 | 1800 | 107.3 | 2.14
+5 | 635 | 172.1 | 1.11
+
+## What moves satisfaction and wait (correlation)
+wait_vs_satisfaction | nurse_load_vs_wait | specialists_vs_wait | beds_vs_wait
+-0.87 | 0.69 | 0.01 | -0.0
+
+## Hospitals
+hospital | visits | avg_wait_min | avg_satisfaction
+Summit Health Center | 989 | 81.4 | 2.78
+Northside Community Hospital | 999 | 81.8 | 2.81
+Riverside Medical Center | 1023 | 81.8 | 2.76
+St. Mary’s Regional Health | 995 | 81.9 | 2.78
+Springfield General Hospital | 994 | 82.7 | 2.73
+
+self-check passed
